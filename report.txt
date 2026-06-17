@@ -1,0 +1,17 @@
+===== GITHUB PROFILE REPORT =====
+
+Username: torvalds
+Name: Linus Torvalds
+Bio: Not Mentioned
+Location: Portland, OR
+Company: Linux Foundation
+
+--- Statistics ---
+Followers: 307723
+Following: 0
+Public Repositories: 12
+
+--- Account Information ---
+Profile URL: https://github.com/torvalds
+Account Created: 2011-09-03T15:26:22Z
+Account Age: 15 years
